@@ -24,7 +24,7 @@ https://projects.eclipse.org/projects/technology.microprofile/releases/reactive-
 
 == Plan Review
 
-The Specification Committee Ballot concluded successfully on 2022-08-30 with the following results.
+The Steering Committee Ballot concluded successfully on 2022-08-30 with the following results.
 
 .Plan Review Ballot Result
 |=============================================================================
@@ -44,4 +44,4 @@ The Specification Committee Ballot concluded successfully on 2022-08-30 with the
 The ballot was run in the https://www.eclipse.org/lists/microprofile-wg/msg01561.html[microprofile-wg mailing list]
 
 == Release Review
-The Specification Committee Ballot concluded successfully on 2022-09-16 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg01599.html[microprofile-wg mailing list].
+The Steering Committee Ballot concluded successfully on 2022-09-16 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg01599.html[microprofile-wg mailing list].

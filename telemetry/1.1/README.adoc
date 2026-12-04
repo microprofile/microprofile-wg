@@ -20,7 +20,7 @@ The proposed issues to be addressed in this release can be found https://github.
 
 == Plan Review
 
-The Specification Committee Ballot concluded successfully on 2023-06-14 with the following results.
+The Steering Committee Ballot concluded successfully on 2023-06-14 with the following results.
 
 .Plan Review Ballot Result
 |=============================================================================
@@ -49,4 +49,4 @@ The ballot was run in the https://www.eclipse.org/lists/microprofile-wg/msg02015
 
 == Release Review
 
-The Specification Committee Ballot concluded successfully on 2023-10-09. The detailed results can be found https://www.eclipse.org/lists/microprofile-wg/msg02240.html[here].
+The Steering Committee Ballot concluded successfully on 2023-10-09. The detailed results can be found https://www.eclipse.org/lists/microprofile-wg/msg02240.html[here].

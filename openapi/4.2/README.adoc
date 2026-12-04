@@ -31,8 +31,8 @@ https://projects.eclipse.org/projects/technology.microprofile/releases/openapi-4
 
 === Plan Review
 
-The Specification Committee Ballot concluded successfully on 2026-04-29 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg03038.html[microprofile-wg mailing list].
+The Steering Committee Ballot concluded successfully on 2026-04-29 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg03038.html[microprofile-wg mailing list].
 
 === Release Review
 
-The Specification Committee Ballot concluded successfully on 2026-10-23 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg03107.html[microprofile-wg mailing list]
+The Steering Committee Ballot concluded successfully on 2026-10-23 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg03107.html[microprofile-wg mailing list]
