@@ -21,5 +21,9 @@ The release won't contain any backwards incompatible changes.
 
 # Ballots
 
+== Plan Review
+
+The Specification Committee Ballot concluded successfully on 2026-04-29 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg03039.html[microprofile-wg mailing list].
+
 == Release Review
 The Specification Committee Ballot concluded successfully on 2026-11-06 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg03128.html[microprofile-wg mailing list]
