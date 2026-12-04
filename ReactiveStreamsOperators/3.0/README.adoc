@@ -45,3 +45,5 @@ The Specification Committee Ballot concluded successfully on 2022-08-09 with the
 
 The ballot was run in the https://www.eclipse.org/lists/microprofile-wg/msg01537.html[microprofile-wg mailing list]
 
+== Release Review
+The Specification Committee Ballot concluded successfully on 2022-09-16 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg01600.html[microprofile-wg mailing list].

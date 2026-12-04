@@ -22,3 +22,10 @@ The release won't contain any backwards incompatible changes.
 * https://projects.eclipse.org/projects/technology.microprofile/releases/jwt-2.1[MicroProfile JWT Auth 2.1 Release Record]
 
 # Ballots
+
+== Plan Review
+
+The Specification Committee Ballot concluded successfully on 2022-08-08 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg01534.html[microprofile-wg mailing list].
+
+== Release Review
+The Specification Committee Ballot concluded successfully on 2022-12-07 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg01768.html[microprofile-wg mailing list].
