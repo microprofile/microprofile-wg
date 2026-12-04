@@ -35,4 +35,4 @@ The Specification Committee Ballot concluded successfully on YYYY-MM-DD with the
 
 === Release Review
 
-The Specification Committee Ballot concluded successfully on YYYY-MM-DD with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msgXXXXX.html[microprofile-wg mailing list]
+The Specification Committee Ballot concluded successfully on 2026-10-23 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg03107.html[microprofile-wg mailing list]

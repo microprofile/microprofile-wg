@@ -50,4 +50,4 @@ pass:[**] Full CDI support is not required. CDI SE support is not required.
 The Specification Committee Ballot concluded successfully on xxx with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msgxxx.html[microprofile-wg mailing list].
 
 == Release Review
-The Specification Committee Ballot concluded successfully on xxx with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msgxxx.html[microprofile-wg mailing list]
+The Specification Committee Ballot concluded successfully on 2026-11-30 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg03159.html[microprofile-wg mailing list]
