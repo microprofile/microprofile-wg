@@ -34,7 +34,7 @@ The release won't contain any backwards incompatible changes.
 
 == Plan Review
 
-The Specification Committee Ballot concluded successfully on 2022-07-26 with the following results.
+The Steering Committee Ballot concluded successfully on 2022-07-26 with the following results.
 
 .Plan Review Ballot Result
 |=============================================================================
@@ -53,3 +53,5 @@ The Specification Committee Ballot concluded successfully on 2022-07-26 with the
 
 The ballot was run in the https://www.eclipse.org/lists/microprofile-wg/msg01497.html[microprofile-wg mailing list]
 
+== Release Review
+The Steering Committee Ballot concluded successfully on 2022-11-18 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg01695.html[microprofile-wg mailing list].

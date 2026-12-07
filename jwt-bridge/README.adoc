@@ -34,3 +34,7 @@ The MP JWT Bridge spec would have a class of certification explicitly laid out f
 More information can be found in MicroProfile sandbox https://github.com/eclipse/microprofile-sandbox/tree/main/proposals/jwt-bridge[jwt-bridge proposal].
 
 # Ballots
+
+== Creation Review
+
+The Steering Committee Ballot concluded successfully on 2023-08-10 with the results documented in the https://www.eclipse.org/lists/microprofile-wg/msg02135.html[microprofile-wg mailing list].
